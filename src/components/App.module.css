@@ -1,0 +1,46 @@
+/* Glassmorphism Card Style */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  padding: 50px;
+  border-radius: 30px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.8);
+  width: 100%;
+  max-width: 400px;
+}
+
+.count {
+  font-size: 6rem;
+  font-weight: 800;
+  color: #2d3748;
+  margin: 20px 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-shadow: 2px 2px 0px rgba(255,255,255,0.5);
+}
+
+.buttons { display: flex; gap: 15px; justify-content: center; }
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+  font-weight: bold;
+}
+
+button:active { transform: scale(0.95); }
+.plus { background: #48bb78; color: white; box-shadow: 0 10px 20px rgba(72,187,120,0.3); }
+.minus { background: #f56565; color: white; box-shadow: 0 10px 20px rgba(245,101,101,0.3); }
+.reset { background: #edf2f7; color: #4a5568; }
